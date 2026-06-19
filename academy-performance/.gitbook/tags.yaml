@@ -1,0 +1,9 @@
+- tag: platform
+  label: Platform
+  icon: desktop
+- tag: education
+  label: Education
+  icon: graduation-cap
+- tag: support
+  label: Support
+  icon: headset
