@@ -46,19 +46,19 @@ GitBook can make FTMO's high-volume education and support content easier to scan
       <td><i class="fa-route" style="color:#27B36A;"></i></td>
       <td><strong>Trader journey</strong></td>
       <td>Challenge options, evaluation phases, objectives, platforms, and account readiness.</td>
-      <td><a href="https://app.gitbook.com/s/XSPACE_TRADER/">trader journey</a></td>
+      <td><a href="https://app.gitbook.com/s/aj8nAZ9aNw2iYAJIy8lM/">trader journey</a></td>
     </tr>
     <tr>
       <td><i class="fa-headset" style="color:#27B36A;"></i></td>
       <td><strong>Support center</strong></td>
       <td>Dummy support workflows for account changes, rewards, rule questions, and escalations.</td>
-      <td><a href="https://app.gitbook.com/s/XSPACE_SUPPORT/">support center</a></td>
+      <td><a href="https://app.gitbook.com/s/ofkfM8PQc2IB4dgnqYZN/">support center</a></td>
     </tr>
     <tr>
       <td><i class="fa-chart-line" style="color:#27B36A;"></i></td>
       <td><strong>Academy and performance</strong></td>
       <td>Learning paths, psychology, tools, community programs, and release communications.</td>
-      <td><a href="https://app.gitbook.com/s/XSPACE_ACADEMY/">academy</a></td>
+      <td><a href="https://app.gitbook.com/s/Fb8AQWwR9xabL8aCHvNE/">academy</a></td>
     </tr>
   </tbody>
 </table>
